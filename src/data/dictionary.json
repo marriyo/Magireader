@@ -1,0 +1,32 @@
+{
+  "serendipity": {
+    "phonetic": "/ˌser.ənˈdɪp.ə.ti/",
+    "partOfSpeech": "noun",
+    "definition": "The occurrence of a fortunate or useful discovery by chance.",
+    "example": "By serendipity, she found the book she had been searching for."
+  },
+  "ephemeral": {
+    "phonetic": "/ɪˈfem.ər.əl/",
+    "partOfSpeech": "adjective",
+    "definition": "Lasting for a very short time.",
+    "example": "The beauty of the evening light was ephemeral."
+  },
+  "eloquent": {
+    "phonetic": "/ˈel.ə.kwənt/",
+    "partOfSpeech": "adjective",
+    "definition": "Fluent or persuasive in speaking or writing.",
+    "example": "He gave an eloquent account of the journey."
+  },
+  "resilient": {
+    "phonetic": "/rɪˈzɪl.i.ənt/",
+    "partOfSpeech": "adjective",
+    "definition": "Able to recover quickly after difficulty or change.",
+    "example": "The resilient community rebuilt after the storm."
+  },
+  "tranquil": {
+    "phonetic": "/ˈtræŋ.kwɪl/",
+    "partOfSpeech": "adjective",
+    "definition": "Free from disturbance; calm and peaceful.",
+    "example": "They read beside the tranquil lake."
+  }
+}
