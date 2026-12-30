@@ -17,6 +17,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Verify application icon
+        shell: pwsh
+        run: |
+          if (!(Test-Path "src-tauri/icons/icon.ico")) {
+            throw "Missing Windows icon: src-tauri/icons/icon.ico"
+          }
+
       - name: Install Node.js
         uses: actions/setup-node@v4
         with:
@@ -28,21 +35,13 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Build frontend and Windows installer
+      - name: Build Windows application
         run: npm run tauri:build
 
-      - name: Upload EXE installer
+      - name: Upload Windows installer
         uses: actions/upload-artifact@v4
         with:
-          name: Magi-Reader-Setup
+          name: Magi-Reader-Windows-Setup
           path: src-tauri/target/release/bundle/nsis/*.exe
           if-no-files-found: error
-          retention-days: 30
-
-      - name: Upload MSI installer
-        uses: actions/upload-artifact@v4
-        with:
-          name: Magi-Reader-MSI
-          path: src-tauri/target/release/bundle/msi/*.msi
-          if-no-files-found: ignore
           retention-days: 30
